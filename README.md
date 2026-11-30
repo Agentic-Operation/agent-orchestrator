@@ -1,4 +1,4 @@
-# agent-orchestrator
+# Agent Orchestrator
 
 Swarm/hierarchical control plane: loads Spec-443 §6.4 topology, validates members against Agent-Registry cards, wires Spec-444 §4 protocol handlers (a2a_jsonrpc/rep/wo_a/mcp), pub/sub coordination variables, conditional sensitivity signals, per-agent autonomy + individual/mesh-level outcome tracking.\n\nRun: `python src/orchestrator.py --port 8093 --registry http://localhost:8080`
 
